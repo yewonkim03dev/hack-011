@@ -5,6 +5,8 @@ Photos in, a sorting decision and a truck route out — one Flask app, two engin
 
 [Arbiter Hacks V1](https://arbiter-hacks-v1.devpost.com/) · **Theme Track — Rethinking Waste**
 
+![CycleRoute AI](docs/screenshots/cover.png)
+
 ![Dashboard](docs/screenshots/dashboard.png)
 
 ---
@@ -259,7 +261,7 @@ Measured runtime on a laptop-class container: **~79 ms** per image analysis (640
 
 ## Demo video
 
-`docs/demo.mp4` — 2 min 15 s, 1920×1080, English captions: problem, triage demo, route
+`docs/demo.mp4` — 2 min 22 s, 1920×1080, English captions: problem, triage demo, route
 before/after, architecture, roadmap.
 
 ## License

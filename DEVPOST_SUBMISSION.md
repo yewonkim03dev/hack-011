@@ -3,7 +3,7 @@
 **Hackathon:** Arbiter Hacks V1
 **Track:** Theme Track — Rethinking Waste
 **Repository:** https://github.com/yewonkim03dev/hack-011
-**Video:** https://youtu.be/`<TODO: paste YouTube link>` (2:15, 1920×1080)
+**Video:** https://youtu.be/`<TODO: paste YouTube link>` (2:22, 1920×1080)
 **Built with:** Python, Flask, OpenCV, NumPy, Pillow, NetworkX, SQLite, HTML/CSS/JavaScript
 
 ---
@@ -78,7 +78,7 @@ persisted in SQLite.
   JS dashboard with an SVG map — no build step, no CDN, works offline.
 * **Tests:** 42 `unittest` cases across vision, optimiser and API.
 * **Assets:** screenshots rendered from live API responses with Pillow (`tools/render_shots.py`)
-  and a 2:15 demo video assembled with ffmpeg from code-drawn frames
+  and a 2:22 demo video assembled with ffmpeg from code-drawn frames
   (`tools/make_demo_video.py`), because the build container has no browser.
 
 ## Challenges we ran into
@@ -161,7 +161,7 @@ against a screenshot.
 ### Submission checklist
 
 - [x] Public code repository (code, tests, docs, samples, video pipeline)
-- [x] Demo video 2:15 with English captions (`docs/demo.mp4`)
+- [x] Demo video 2:22 with English captions (`docs/demo.mp4`)
 - [ ] Video uploaded to YouTube / Vimeo → paste link above
 - [ ] Repository visibility switched to **public** (currently private)
 - [ ] Devpost form filled with the sections above and track = Theme Track
