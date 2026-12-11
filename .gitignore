@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.DS_Store
+
+# runtime artefacts
+data/samples/
+data/thumbs/
+data/cycleroute.db
+data/*.db-journal
+docs/frames/
+*.log
+
+docs/.video_parts/
