@@ -170,7 +170,7 @@ def slide_problem(t: float) -> Image.Image:
     y = bullet(img, (146, y), "16.9 % average inbound contamination",
                "measured across U.S. curbside programs (The Recycling Partnership, 2020).", colour=K.AMBER, width=680)
     y = bullet(img, (146, y), "One food-soiled bottle",
-               "can downgrade an entire bale: buyers reject loads above ~2 % contamination.", colour=K.AMBER, width=680)
+               "can downgrade an entire bale — bales are priced, or rejected, on contamination well under 5 %.", colour=K.AMBER, width=680)
 
     K.card(img, [940, 230, W - 110, 700], 20)
     K.text(d, (976, 258), "On the road", 26, K.BLUE, "bold")
