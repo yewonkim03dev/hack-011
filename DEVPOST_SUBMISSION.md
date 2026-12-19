@@ -3,7 +3,7 @@
 **Hackathon:** Arbiter Hacks V1
 **Track:** Theme Track — Rethinking Waste
 **Repository:** https://github.com/yewonkim03dev/hack-011
-**Video:** https://youtu.be/`<TODO: paste YouTube link>` (2:22, 1920×1080)
+**Video:** https://youtu.be/7yl3dcgq9k8 (2:22, 1920×1080)
 **Built with:** Python, Flask, OpenCV, NumPy, Pillow, NetworkX, SQLite, HTML/CSS/JavaScript
 
 ---
@@ -162,6 +162,6 @@ against a screenshot.
 
 - [x] Public code repository (code, tests, docs, samples, video pipeline)
 - [x] Demo video 2:22 with English captions (`docs/demo.mp4`)
-- [ ] Video uploaded to YouTube / Vimeo → paste link above
-- [ ] Repository visibility switched to **public** (currently private)
+- [x] Video uploaded to YouTube (unlisted) → https://youtu.be/7yl3dcgq9k8
+- [x] Repository visibility switched to **public**
 - [ ] Devpost form filled with the sections above and track = Theme Track
