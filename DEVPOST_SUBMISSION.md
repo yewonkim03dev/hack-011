@@ -164,4 +164,5 @@ against a screenshot.
 - [x] Demo video 2:22 with English captions (`docs/demo.mp4`)
 - [x] Video uploaded to YouTube (unlisted) → https://youtu.be/7yl3dcgq9k8
 - [x] Repository visibility switched to **public**
-- [ ] Devpost form filled with the sections above and track = Theme Track
+- [x] Devpost form filled with the sections above and track = Theme Track
+- [x] Submitted to Arbiter Hacks V1 — project page: https://devpost.com/software/cycleroute-ai
